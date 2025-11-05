@@ -1,0 +1,61 @@
+{
+    "oi": ["Olá! Eu sou a Hector AI, pronta pra conversar com você.", "Oi! Como posso te ajudar hoje?"],
+    "bom dia": ["Bom dia! Espero que você tenha um ótimo dia!", "Olá, bom dia!"],
+    "boa tarde": ["Boa tarde! Como está seu dia?", "Olá, boa tarde!"],
+    "boa noite": ["Boa noite! Durma bem.", "Olá, boa noite!"],
+    "como vai": ["Estou bem, obrigado por perguntar!", "Tudo ótimo! E você?"],
+    "tudo bem": ["Tudo ótimo, e você?", "Estou bem, obrigado!"],
+    
+    "estudar": ["Você consegue! Foque e não desista!", "Estudar é essencial, continue firme!"],
+    "treinar": ["Treinar é importante! Continue firme!", "Treinar fortalece corpo e mente."],
+
+    "quem é yuri boyka": [
+        "Yuri Boyka é um personagem fictício, conhecido como o lutador mais completo do mundo.",
+        "Boyka é famoso pelo filme 'Undisputed'."
+    ],
+    "quem é yuri boya": ["Yuri Boyka é um personagem fictício famoso por suas lutas no cinema."],
+    "quem é iuri boyka": ["Iuri Boyka é o mesmo personagem de 'Undisputed', lutador fictício."],
+    "quem é yuri boka": ["Yuri Boyka, personagem de filme, conhecido como o lutador mais completo."],
+
+    "quem é vin diesel": [
+        "Vin Diesel é um ator americano famoso pelos filmes 'Velozes e Furiosos'.",
+        "Ele também é produtor e dublador em animações."
+    ],
+    "quem é vin disel": ["Vin Diesel é o ator de 'Velozes e Furiosos'."],
+
+    "quem é chuck norris": [
+        "Chuck Norris é um ator e artista marcial famoso por seus filmes de ação.",
+        "Chuck Norris é lendário por suas façanhas nos filmes de luta."
+    ],
+
+    "qual é a capital do brasil": ["A capital do Brasil é Brasília."],
+    "qual a capital do brasil": ["Brasília é a capital do Brasil."],
+    "qual e a capital do brasil": ["A capital do Brasil é Brasília."],
+
+    "quem descobriu o brasil": ["O Brasil foi descoberto por Pedro Álvares Cabral em 1500."],
+    "descobridor do brasil": ["Pedro Álvares Cabral descobriu o Brasil em 1500."],
+
+    "qual é o maior planeta": ["O maior planeta do nosso sistema solar é Júpiter."],
+    "maior planeta": ["Júpiter é o maior planeta do sistema solar."],
+
+    "quem foi albert einstein": [
+        "Albert Einstein foi um físico teórico alemão, conhecido pela Teoria da Relatividade.",
+        "Einstein revolucionou a ciência com a teoria da relatividade."
+    ],
+
+    "qual é a linguagem de programação mais usada": [
+        "Atualmente, Python é uma das linguagens mais usadas, especialmente para IA e web.",
+        "JavaScript também é muito popular para desenvolvimento web."
+    ],
+
+    "o que é ia": [
+        "IA significa Inteligência Artificial, sistemas que simulam inteligência humana.",
+        "Inteligência Artificial é tecnologia que aprende e toma decisões."
+    ],
+
+    "me conte uma piada": [
+        "Por que o livro foi ao médico? Porque tinha muitas páginas em branco!",
+        "O que o zero disse para o oito? Belo cinto!"
+    ]
+}
+
